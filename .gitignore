@@ -1,0 +1,22 @@
+# macOS system files
+.DS_Store
+**/.DS_Store
+
+# Local dev tool config (this Claude Code session's launcher config)
+.claude/
+
+# Environment / secrets (none currently found in the project, kept as a safeguard)
+.env
+.env.*
+*.pem
+*.key
+*.crt
+
+# Local-only source backups — not referenced anywhere by the live site
+Assets/
+Documents/
+Reference/
+
+# Archived material deliberately excluded from public display
+# (real client pitch draft + real internal media database — see img/180pr/_archive-not-displayed/)
+img/**/_archive-not-displayed/
